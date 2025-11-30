@@ -1,0 +1,8 @@
+{
+  "name": "Lil Roun",
+  "description": "A live voice AI companion optimized for wearable interfaces using the Gemini Live API.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation"
+  ]
+}
